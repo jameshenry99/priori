@@ -4,6 +4,12 @@
 
 As suas prioridades do ClickUp, sempre à vista. O Priori é um card de vidro que fica na sua tela e mostra o progresso, o prazo e o próximo passo das atividades que você escolher. Ele se atualiza sozinho a cada 2 horas e só lê: não muda nada no seu ClickUp.
 
+## Vídeo: como instalar e usar
+
+[![Assistir ao vídeo tutorial do Priori](capa-video.jpg)](https://github.com/jameshenry99/priori/blob/main/priori-tutorial.mp4)
+
+[Assistir](https://github.com/jameshenry99/priori/blob/main/priori-tutorial.mp4) ou [baixar o vídeo](https://github.com/jameshenry99/priori/raw/main/priori-tutorial.mp4) (3 min 49 s, 27 MB).
+
 ## Baixar
 
 | Computador | Arquivo |
