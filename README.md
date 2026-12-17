@@ -1,0 +1,33 @@
+# Prioridades do mês
+
+Um card de vidro que fica na sua tela com as prioridades que você escolher no ClickUp. Ele se atualiza sozinho a cada 2 horas e só lê: não muda nada no seu ClickUp.
+
+## Baixar
+
+| Computador | Arquivo |
+|---|---|
+| Windows 10 ou 11 | [Prioridades-Windows.exe](https://github.com/jameshenry99/prioridades-do-mes/releases/latest/download/Prioridades-Windows.exe) |
+| Mac com chip Apple (M1 ou mais novo) | [Prioridades-Mac-Apple-Silicon.dmg](https://github.com/jameshenry99/prioridades-do-mes/releases/latest/download/Prioridades-Mac-Apple-Silicon.dmg) |
+| Mac com chip Intel | [Prioridades-Mac-Intel.dmg](https://github.com/jameshenry99/prioridades-do-mes/releases/latest/download/Prioridades-Mac-Intel.dmg) |
+
+No Mac, para saber o chip: menu da maçã > Sobre Este Mac. É preciso ter o macOS 14 ou mais novo.
+
+## Instalar no Windows
+
+1. Abra o arquivo baixado.
+2. O Windows pode avisar que não reconhece o app. Clique em **Mais informações** e depois em **Executar assim mesmo**. Isso só acontece na primeira vez.
+3. Clique em **Instalar**.
+
+## Instalar no Mac
+
+1. Abra o arquivo baixado e arraste o app para a pasta **Aplicativos**.
+2. Abra o app pela pasta Aplicativos. O Mac vai avisar que não conseguiu verificar o app: feche o aviso.
+3. Vá em **Ajustes do Sistema > Privacidade e Segurança**, desça até o aviso sobre o app e clique em **Abrir Mesmo Assim**. Isso só acontece na primeira vez.
+
+## Começar a usar
+
+1. No card, clique em **Abrir o ClickUp**. Em **API Token**, clique em Generate (ou Copy, se já existir).
+2. Cole o token no card e clique em **Conectar**. Ele fica guardado só no seu computador, protegido.
+3. Clique em **Adicionar prioridade** e cole o link da atividade. Repita para cada uma.
+
+As versões novas entram sozinhas.
