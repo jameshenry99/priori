@@ -6,9 +6,9 @@ As suas prioridades do ClickUp, sempre à vista. O Priori é um card de vidro qu
 
 ## Vídeo: como instalar e usar
 
-[![Assistir ao vídeo tutorial do Priori](capa-video.jpg)](https://github.com/jameshenry99/priori/blob/main/priori-tutorial.mp4)
+[![Assistir ao vídeo tutorial do Priori](capa-video.jpg)](https://github.com/jameshenry99/priori/raw/main/priori-tutorial.mp4)
 
-[Assistir](https://github.com/jameshenry99/priori/blob/main/priori-tutorial.mp4) ou [baixar o vídeo](https://github.com/jameshenry99/priori/raw/main/priori-tutorial.mp4) (3 min 49 s, 27 MB).
+[Baixar o vídeo](https://github.com/jameshenry99/priori/raw/main/priori-tutorial.mp4) (3 min 49 s, 27 MB). Ele baixa no seu computador: depois é só abrir o arquivo para assistir.
 
 ## Baixar
 
